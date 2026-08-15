@@ -1,0 +1,1 @@
+c:\Users\Sahil\OneDrive\Desktop\telecom analysis\Images\Telecom_Customer_Deshboard.png
